@@ -132,7 +132,7 @@ void tlshd_log_notice(const char *fmt, ...)
 
 /**
  * @brief Emit "system call failed" notification
- * @param[in]     prefix  Identifier string
+ * @param[in]      prefix  Identifier string
  */
 void tlshd_log_perror(const char *prefix)
 {
@@ -150,7 +150,7 @@ void tlshd_log_gai_error(int error)
 
 struct tlshd_cert_status_bit {
 	unsigned int	bit;
-	char		*name;
+	const char	*name;
 };
 
 static const struct tlshd_cert_status_bit tlshd_cert_status_names[] = {
